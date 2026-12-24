@@ -39,7 +39,7 @@ npm run capture                   # 可选：重拍 1920×1080 静帧与页面�
 - `GET /app/data/dialogue.json` → 200，`application/json; charset=utf-8`
 - `GET /app/src/main.js` → 200，`text/javascript; charset=utf-8`
 
-这说明应用的运行时不依赖已安装的开发包。`npm ci` 只用于重新安装测试用的 Playwright；该安装命令需要访问 npm 包仓库，运行时应用本身不需要联网。Node 20 与 Edge 未单独执行浏览器套件。
+这说明应用的运行时不依赖已安装的开发包。`npm ci` 只用于重新安装测试用的 Playwright；该安装命令需要访问 npm 包仓库，运行时应用本身不需要联网。项目最低 Node 版本已对齐为 24；当前环境为 Node 24.14.0，Edge 未执行浏览器套件。
 
 ## 3. 静态检查（13/13）
 
@@ -146,9 +146,9 @@ ffprobe 详细输出与帧/包统计保存在：
 
 ## 8. 未核实 / 已知限制（必须与上面的结果一起读）
 
-- 只在 **Chrome 159 / Windows** 上跑过浏览器测试；没有 Firefox、Safari、Edge、移动真机或真实触屏设备测试。Node 24.14.0 实跑；Node 20 未单独执行。
+- 只在 **Chrome 159 / Windows** 上跑过浏览器测试；没有 Firefox、Safari、Edge、移动真机或真实触屏设备测试。Node 24.14.0 实跑；Node 22 及更早版本未验证。
 - 没有外部专业视觉/前端评审，没有用户研究，没有专业配音。
-- 视频导出是实时 MediaRecorder WebM：分辨率 1280×720，帧率随设备变化；容器不写入 duration；ffmpeg 对 Opus 边界有非致命 warning。没有逐帧离线导出，也没有 MP4/H.264 输出。
+- 视频导出是实时 MediaRecorder WebM 预览（网页是主交付，WebM 不是离线成片母版）：分辨率 1280×720，帧率随设备变化；容器不写入 duration；ffmpeg 对 Opus 边界有非致命 warning。没有逐帧离线导出，也没有 MP4/H.264 输出。
 - 全片录制约 206 秒、约 56 MB；低端设备可能更慢或文件更大。默认验证只跑 2.2 秒片段；全片必须显式运行 `npm run test:full`。
 - 字形来自系统字体，不同系统可能行宽/断行略异；主台词安全区和意群断行已固定，减少移植差异。
 - 这是原创虚构题，不是真实客户委托，也不是人类设计师/工程师项目；不满足“真实委托”或“人类从业者”这两个特定来源分支，不应被写成满足。

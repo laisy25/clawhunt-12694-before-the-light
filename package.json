@@ -6,7 +6,7 @@
   "description": "An original interactive code-generated short film and its Visual Coding task package.",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "start": "node scripts/serve.mjs",
