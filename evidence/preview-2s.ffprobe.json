@@ -1,0 +1,27 @@
+﻿{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "index": 0,
+            "codec_name": "vp8",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+        },
+        {
+            "index": 1,
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2
+        }
+    ],
+    "format": {
+        "size": "574780"
+    }
+}

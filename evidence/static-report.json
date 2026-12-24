@@ -1,0 +1,71 @@
+{
+  "kind": "static-check",
+  "generatedAt": "2026-12-24T18:02:23.045Z",
+  "node": "v24.14.0",
+  "totals": {
+    "checks": 13,
+    "passed": 13,
+    "failed": 0
+  },
+  "app": {
+    "payloadBytes": 139482,
+    "payloadKiB": 136.2,
+    "lineCount": 29,
+    "chapterCount": 7,
+    "duration": 204
+  },
+  "results": [
+    {
+      "name": "canonical dialogue JSON is valid and has 29 lines",
+      "ok": true
+    },
+    {
+      "name": "seven chapters are contiguous and cover 0–204 seconds",
+      "ok": true
+    },
+    {
+      "name": "both speakers are used, and only the two intended speakers exist",
+      "ok": true
+    },
+    {
+      "name": "the dialogue contains exactly two overlap windows and one long silent interval",
+      "ok": true
+    },
+    {
+      "name": "the 02:17:28 beat is exact and the 28-second extension is coherent",
+      "ok": true
+    },
+    {
+      "name": "the narrative beats have distinct chapter placement",
+      "ok": true
+    },
+    {
+      "name": "the app copy exactly matches the canonical dialogue input",
+      "ok": true
+    },
+    {
+      "name": "the app has no runtime dependencies and no inline scripts",
+      "ok": true
+    },
+    {
+      "name": "the reference app payload stays lightweight",
+      "ok": true
+    },
+    {
+      "name": "no external network URLs are hard-coded in the app runtime",
+      "ok": true
+    },
+    {
+      "name": "the visual reference stills and the look-development notes exist",
+      "ok": true
+    },
+    {
+      "name": "the required license grants training and adaptation rights",
+      "ok": true
+    },
+    {
+      "name": "there are no placeholder markers in the shipped app or docs",
+      "ok": true
+    }
+  ]
+}

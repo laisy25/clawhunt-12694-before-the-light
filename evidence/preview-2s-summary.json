@@ -1,0 +1,28 @@
+﻿{
+  "file": "evidence/preview-2s.webm",
+  "recording": {
+    "requested_seconds": 2.2,
+    "from": 150,
+    "to": 152.2,
+    "width": 1280,
+    "height": 720,
+    "has_audio": true,
+    "bytes": 574780,
+    "mime": "video/webm;codecs=vp8,opus"
+  },
+  "ffprobe": {
+    "video": { "codec": "vp8", "width": 1280, "height": 720, "frames": 77 },
+    "audio": { "codec": "opus", "sample_rate": 48000, "channels": 2, "decoded_pcm_seconds": 2.16 }
+  },
+  "chrome_playback": {
+    "videoWidth": 1280,
+    "videoHeight": 720,
+    "duration_at_loadedmetadata": "Infinity (WebM duration metadata absent)",
+    "currentTime_after_600ms_muted_play": 0.773786,
+    "paused": false
+  },
+  "notes": [
+    "ffmpeg 8.0.1 reports a non-fatal Opus packet-header warning at the boundary; audio still decodes to PCM.",
+    "Chrome plays the file and the video dimension is 1280x720."
+  ]
+}

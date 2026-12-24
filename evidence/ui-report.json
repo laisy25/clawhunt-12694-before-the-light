@@ -1,0 +1,205 @@
+{
+  "kind": "browser-check",
+  "generatedAt": "2026-12-24T17:47:51.648Z",
+  "baseUrl": "http://127.0.0.1:64834/app/",
+  "browser": "159.0.8154.113",
+  "totals": {
+    "checks": 19,
+    "passed": 19,
+    "failed": 0
+  },
+  "previewExport": {
+    "filename": "before-the-light-clip-02m30s.webm",
+    "size": 574780,
+    "type": "video/webm;codecs=vp8,opus",
+    "from": 150,
+    "stopAt": 152.2,
+    "seconds": 2.1999999999999886,
+    "hasAudio": true,
+    "width": 1280,
+    "height": 720,
+    "download": false,
+    "saved": "evidence\\preview-2s.webm",
+    "suggestedFilename": "before-the-light-clip-02m30s.webm",
+    "extension": "webm"
+  },
+  "results": [
+    {
+      "name": "initial page is paused at 00:00 with 29 lines and 7 chapters",
+      "ok": true,
+      "ms": 4,
+      "detail": {
+        "duration": 204,
+        "storyClock": "02:14:30"
+      }
+    },
+    {
+      "name": "no external network requests or failed resources on load",
+      "ok": true,
+      "ms": 1,
+      "detail": {
+        "requests": 7,
+        "external": 0
+      }
+    },
+    {
+      "name": "the initial frame is rendered, not a blank canvas",
+      "ok": true,
+      "ms": 258,
+      "detail": {
+        "quantizedColors": 88,
+        "brightSamples": 79
+      }
+    },
+    {
+      "name": "the page does not autoplay or create an AudioContext before a gesture",
+      "ok": true,
+      "ms": 456,
+      "detail": null
+    },
+    {
+      "name": "playback advances, pauses, and records an active Web Audio context",
+      "ok": true,
+      "ms": 1144,
+      "detail": {
+        "advancedTo": 0.74,
+        "audioState": "running"
+      }
+    },
+    {
+      "name": "timeline scrubbing and chapter jumps update state and rendered content",
+      "ok": true,
+      "ms": 221,
+      "detail": null
+    },
+    {
+      "name": "overlap windows preserve both speakers and select the latest line",
+      "ok": true,
+      "ms": 11,
+      "detail": {
+        "overlapA": [
+          "L04",
+          "L05"
+        ],
+        "overlapB": [
+          "L16",
+          "L17"
+        ]
+      }
+    },
+    {
+      "name": "the 02:17:28 beat, countdown, and lamp-off are exact",
+      "ok": true,
+      "ms": 15,
+      "detail": {
+        "clock": "02:17:28",
+        "at150": 28,
+        "at178": 0,
+        "lampPowerAt181": 0
+      }
+    },
+    {
+      "name": "view modes change the non-verbal overlay without changing time or dialogue",
+      "ok": true,
+      "ms": 192,
+      "detail": null
+    },
+    {
+      "name": "keyboard shortcuts reach play, mute, view, seek, and the script dialog",
+      "ok": true,
+      "ms": 162,
+      "detail": null
+    },
+    {
+      "name": "the script drawer has all 29 lines and a line click seeks and plays",
+      "ok": true,
+      "ms": 164,
+      "detail": null
+    },
+    {
+      "name": "dragging the stage moves the beam, releases to canonical, and does not toggle playback",
+      "ok": true,
+      "ms": 1440,
+      "detail": {
+        "peakOffset": 0
+      }
+    },
+    {
+      "name": "PNG export returns a 1920×1080 image blob",
+      "ok": true,
+      "ms": 164,
+      "detail": {
+        "size": 2060386,
+        "filename": "before-the-light-frame-02m19s.png",
+        "dimensions": "1920x1080"
+      }
+    },
+    {
+      "name": "live video export records picture and synthesized audio",
+      "ok": true,
+      "ms": 3207,
+      "detail": {
+        "size": 574780,
+        "type": "video/webm;codecs=vp8,opus",
+        "hasAudio": true,
+        "filename": "before-the-light-clip-02m30s.webm",
+        "extension": "webm"
+      }
+    },
+    {
+      "name": "the document has no horizontal overflow and all buttons have accessible names",
+      "ok": true,
+      "ms": 1,
+      "detail": {
+        "overflow": 0,
+        "unnamed": 0,
+        "buttons": 51
+      }
+    },
+    {
+      "name": "a deep link restores time and view without autoplay",
+      "ok": true,
+      "ms": 1,
+      "detail": {
+        "t": 151.2,
+        "view": "lan",
+        "primary": "L26"
+      }
+    },
+    {
+      "name": "390×844 mobile layout fits, plays, and opens the full script",
+      "ok": true,
+      "ms": 322,
+      "detail": {
+        "overflow": 0,
+        "canvasWidth": 390,
+        "canvasHeight": 217.375,
+        "canvasLeft": 0,
+        "canvasRight": 390,
+        "playTop": 337.015625,
+        "playBottom": 381.015625,
+        "viewport": 390,
+        "discount": 390,
+        "canvas": "390x217"
+      }
+    },
+    {
+      "name": "prefers-reduced-motion is reflected in state and still renders",
+      "ok": true,
+      "ms": 19,
+      "detail": {
+        "reducedMotion": true,
+        "quantizedColors": 237
+      }
+    },
+    {
+      "name": "no console errors or uncaught exceptions occurred",
+      "ok": true,
+      "ms": 0,
+      "detail": {
+        "consoleErrors": 0,
+        "pageErrors": 0
+      }
+    }
+  ]
+}

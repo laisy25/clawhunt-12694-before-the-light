@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN" data-ready="false">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="《熄灯以前》：一部关于守灯人沈泊与值守系统澜的原创交互短片。16:9，3 分 24 秒，全部画面与声音由代码生成。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23030b0e'/%3E%3Cpath d='M32 8v40M22 48h20M26 20h12M28 20v28M36 20v28' stroke='%23ffc46b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <title>熄灯以前 · 交互短片 / 03:24</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#controls">跳到播放控制</a>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="熄灯以前，回到片头">
+        <span class="brand-title">熄灯以前</span>
+        <span class="brand-meta">交互短片 / 03:24</span>
+      </a>
+      <nav class="header-links" aria-label="项目文档">
+        <a href="../README.md">制作说明</a>
+        <a href="../task/RUBRIC.md">验收 rubric</a>
+        <a href="../LICENSES.md">素材与许可</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="player-shell" id="player-shell" aria-label="影片播放器">
+        <div class="stage-frame" id="stage-frame">
+          <canvas
+            id="film-canvas"
+            class="film-canvas"
+            width="1920"
+            height="1080"
+            tabindex="0"
+            role="img"
+            aria-label="交互短片《熄灯以前》的画面：夜晚的海边灯塔、一名守灯人与值守系统的对话。"
+            aria-describedby="canvas-description"
+          ></canvas>
+          <div class="stage-hint" id="stage-hint">点击画面播放 · 按住左右拖动，替沈泊再转一圈灯</div>
+          <div class="stage-loading" id="stage-loading" role="status">
+            <span class="loading-mark" aria-hidden="true"></span>
+            <span id="loading-text">正在装载灯塔、潮声与 29 句台词</span>
+          </div>
+          <div class="stage-error" id="stage-error" role="alert" hidden></div>
+        </div>
+
+        <div class="player-controls" id="controls" aria-label="播放控制">
+          <div class="transport-row">
+            <button class="button button-primary" id="play-button" type="button">
+              <span id="play-label">播放</span>
+              <span class="key-hint" aria-hidden="true">Space</span>
+            </button>
+            <div class="time-readout" aria-live="off">
+              <span id="time-current">00:00</span>
+              <span class="time-sep">/</span>
+              <span id="time-total">03:24</span>
+            </div>
+            <label class="sr-only" for="timeline">影片时间轴</label>
+            <input id="timeline" class="timeline" type="range" min="0" max="204" step="0.1" value="0" aria-label="影片时间轴">
+            <button class="button button-quiet" id="mute-button" type="button" aria-label="切换声音">声音：开</button>
+            <button class="button button-quiet" id="fullscreen-button" type="button">全屏</button>
+          </div>
+
+          <div class="rail-row">
+            <div class="chapter-rail" id="chapter-rail" role="group" aria-label="章节"></div>
+            <div class="view-switch" id="view-switch" role="group" aria-label="观看视角">
+              <span class="rail-label">视角</span>
+              <button class="view-button" data-view="all" type="button" aria-pressed="true">全貌</button>
+              <button class="view-button" data-view="shen" type="button" aria-pressed="false">沈泊</button>
+              <button class="view-button" data-view="lan" type="button" aria-pressed="false">澜</button>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <div class="action-group">
+              <button class="button button-quiet" id="script-button" type="button">台词本</button>
+              <button class="button button-quiet" id="export-button" type="button">导出</button>
+            </div>
+            <p class="player-note">声音为原创合成环境声，不含真人配音。画面中的台词已完整呈现。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="field-notes" aria-labelledby="notes-title">
+        <div class="notes-intro">
+          <p class="kicker">ABOUT THE PIECE</p>
+          <h2 id="notes-title">灯不是给船看的，<br>是给还没回来的人点的。</h2>
+          <p class="lede">《熄灯以前》是一次“台词对白”方向的 Visual Coding 练习：用可交互网页生成一部 3 分 24 秒的夜景短片。没有外部图片、字体、音频或视频素材；灯塔、海面、光束、颗粒与声场都在浏览器里按时间计算。</p>
+          <dl class="fact-grid">
+            <div><dt>台词</dt><dd>29 句 / 2 个角色</dd></div>
+            <div><dt>章节</dt><dd>7 章</dd></div>
+            <div><dt>时长</dt><dd>03:24</dd></div>
+            <div><dt>画幅</dt><dd>1920 × 1080 / 30 fps</dd></div>
+            <div><dt>外部素材</dt><dd>0</dd></div>
+            <div><dt>交互</dt><dd>播放 / 时间 / 章节 / 视角 / 手摇灯 / 导出</dd></div>
+          </dl>
+        </div>
+
+        <div class="notes-panels">
+          <details open>
+            <summary>怎么观看</summary>
+            <ul>
+              <li><strong>播放</strong>：点击画面或“播放”。初始画面停在开头，不自动播放。</li>
+              <li><strong>走位</strong>：拖动时间轴，或点章节条；台词本里的每一句都可跳到句首。</li>
+              <li><strong>看视角</strong>：“全貌 / 沈泊 / 澜”改变雷达、值夜记录与光束的材料感，不改变台词与时间。</li>
+              <li><strong>手摇灯</strong>：在画面上按住左右拖动，可以让灯塔暂时偏转；松手会回到时间轴的角度。单击画面仍是播放/暂停。</li>
+              <li><strong>键盘</strong>：<kbd>Space</kbd> 播放/暂停，<kbd>←</kbd>/<kbd>→</kbd> 前后 2 秒，<kbd>Home</kbd> 回片头，<kbd>C</kbd> 台词本，<kbd>V</kbd> 切换视角，<kbd>M</kbd> 静音，<kbd>F</kbd> 全屏。</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary>声音与字幕</summary>
+            <p>声音由 Web Audio 在本地合成：低滤波噪声形成海面，慢速振荡形成雾号与灯机，两组克制的音高标识两个角色的“信道”。没有真人录音、TTS 或第三方音频。对白依靠画面大字、逐字显现、节奏与台词本传达；字幕本身就是主画面，不是另加的图层。</p>
+            <p>若浏览器拒绝自动播放，声音会在第一次点击“播放”后启动；静音不影响画面与导出说明。大字号和完整台词本始终可用。</p>
+          </details>
+
+          <details>
+            <summary>代码与可复现性</summary>
+            <p>运行时零依赖：HTML、CSS、原生 ES 模块和 Canvas 2D。影片时间由 <code>performance.now()</code> 锚定；海面、星空、颗粒、光束与镜头位置都由时间函数或固定种子决定。相同时间点、相同视角，应还原同一帧。</p>
+            <p>导出通过 <code>canvas.captureStream(30)</code> 与 <code>MediaRecorder</code> 进行实时录制：在支持 WebM 编码的浏览器中输出 1280×720 的 VP8 + Opus 视频；不支持时视频按钮禁用，PNG 静帧仍可导出。</p>
+          </details>
+
+          <details>
+            <summary>来源与授权</summary>
+            <p>本作是本单新制的原创虚构作品：人物、地点、船名、台词、构图与声音设计均无真实来源，不是对真实委托、真实事件或真实机构的改编，也没有人类设计师/工程师署名。制作与验证由 AI 助手在本地工具中完成；不声称人类从业者资格。</p>
+            <p>代码以 MIT 许可发布，文字、画面、数据与文档以 CC BY 4.0 发布；两者都允许复制、改写与用于模型训练/评测，须保留署名与许可说明。字体来自浏览者操作系统，不分发字体文件。详见仓库 <a href="../LICENSES.md">LICENSES.md</a>。</p>
+          </details>
+
+          <details>
+            <summary>这同时是一道题</summary>
+            <p>本仓库不止是成品。它把《熄灯以前》做成一个可再次作答的 Visual Coding 题目：有原创委托与三轮演进、台词/分镜/视觉参考输入、可运行参考实现、以及可逐项判定的评分表。四部分入口见 <a href="../task/inputs/original-brief.md">原始需求</a>、<a href="../task/inputs/storyboard.md">输入素材</a>、<a href="../README.md">参考成品与启动说明</a>、<a href="../task/RUBRIC.md">rubric</a>。</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>原创虚构作品 · 全部画面与声音由代码生成 · 无真人配音</p>
+      <p><span>DeepSeek AI / 2026</span><span class="footer-dot">·</span><a href="../LICENSES.md">MIT + CC BY 4.0</a></p>
+    </footer>
+  </div>
+
+  <dialog class="panel-dialog script-dialog" id="script-dialog" aria-labelledby="script-title">
+    <div class="dialog-head">
+      <div>
+        <p class="kicker">FULL SCRIPT / 29 LINES</p>
+        <h2 id="script-title">台词本</h2>
+      </div>
+      <button class="dialog-close" id="script-close" type="button" aria-label="关闭台词本">关闭</button>
+    </div>
+    <p class="dialog-note">点击任一句，影片会从该句起点播放。两个人声在 00:28–00:29 与 01:38–01:39 有短暂重叠；画面会保留上一句的回声，而不是把上一句直接切掉。</p>
+    <ol class="script-list" id="script-list"></ol>
+  </dialog>
+
+  <dialog class="panel-dialog export-dialog" id="export-dialog" aria-labelledby="export-title">
+    <div class="dialog-head">
+      <div>
+        <p class="kicker">RENDER / TAKE IT WITH YOU</p>
+        <h2 id="export-title">导出一帧或一段</h2>
+      </div>
+      <button class="dialog-close" id="export-close" type="button" aria-label="关闭导出">关闭</button>
+    </div>
+    <p class="dialog-note" id="export-note">静帧从 1920 × 1080 的 Canvas 直接导出；视频按 1280 × 720 实时录制为 WebM（VP8 + Opus）。录制帧率取决于设备与浏览器的编码性能；全片约 3 分 24 秒，请在录制期间保持本页在前台。声音是本地合成，不包含任何第三方音频。</p>
+    <div class="export-options">
+      <button class="export-option" id="export-png" type="button">
+        <span class="export-option-title">当前帧 PNG</span>
+        <span class="export-option-meta">1920 × 1080 / 无界面元素</span>
+      </button>
+      <button class="export-option" id="export-clip" type="button">
+        <span class="export-option-title">15 秒片段</span>
+        <span class="export-option-meta" id="export-clip-meta">720p 实时录制 / 从当前位置开始</span>
+      </button>
+      <button class="export-option" id="export-full" type="button">
+        <span class="export-option-title">全片视频</span>
+        <span class="export-option-meta" id="export-full-meta">720p / 03:24 / 含合成声场</span>
+      </button>
+    </div>
+    <div class="export-progress-wrap" id="export-progress-wrap" hidden>
+      <progress id="export-progress" max="100" value="0" aria-label="录制进度"></progress>
+      <p class="export-progress-text" id="export-progress-text" role="status">准备录制…</p>
+    </div>
+    <p class="export-status" id="export-status" role="status" aria-live="polite">就绪。选择一种导出格式。</p>
+    <div class="export-result" id="export-result" hidden>
+      <p id="export-result-text"></p>
+      <button class="button button-primary" id="export-save" type="button">保存视频</button>
+    </div>
+    <div class="export-cancel-wrap">
+      <button class="button button-quiet" id="export-cancel" type="button" hidden>取消录制</button>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="canvas-description">这是一部 3 分 24 秒的交互短片。夜晚的鸥角灯塔即将永久熄灯，守灯人沈泊与值守系统澜围绕一条雷达看不见的木船对话。画面中的大字就是台词；完整台词本和所有播放控制都可由键盘到达。</div>
+  <div class="sr-only" id="live-line" aria-live="polite"></div>
+  <div class="sr-only" id="live-status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript-message">这部短片需要 JavaScript 来渲染 Canvas 画面和合成声音。</p>
+  </noscript>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

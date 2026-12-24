@@ -1,0 +1,332 @@
+{
+  "version": "3.0",
+  "project": {
+    "title": "熄灯以前",
+    "title_en": "BEFORE THE LIGHT GOES OUT",
+    "genre": "台词对白",
+    "format": "16:9 单频交互短片",
+    "duration": 204,
+    "fps": 30,
+    "resolution": [1920, 1080],
+    "screen_language": "zh-CN",
+    "disclosure": "原创虚构作品。人物、地点、船名与事件均为虚构；非真实委托，无真人配音。",
+    "logline": "自动化前夜，守灯人沈泊与值守系统澜为一条不在雷达上的木船，多亮了二十八秒。"
+  },
+  "speakers": [
+    {
+      "id": "shen",
+      "name": "沈泊",
+      "role": "守灯人",
+      "color": "#FFC46B",
+      "voice": "宽而低，语速慢，句尾常留半拍"
+    },
+    {
+      "id": "lan",
+      "name": "澜",
+      "role": "值守系统",
+      "color": "#7CE7D8",
+      "voice": "平稳、准确，几乎不使用情绪词"
+    }
+  ],
+  "visual": {
+    "clock_start": "02:14:30",
+    "clock_mode": "叙事时间与片长 1:1 前进",
+    "scheduled_shutdown": 150,
+    "extension_seconds": 28,
+    "extension_window": [150, 178],
+    "boat_reveal": 139.5,
+    "lamp_off": 178,
+    "end_card": 199.5
+  },
+  "chapters": [
+    {
+      "id": "shutdown-order",
+      "number": 1,
+      "label": "熄灯令",
+      "start": 0,
+      "end": 24
+    },
+    {
+      "id": "no-echo",
+      "number": 2,
+      "label": "无回波",
+      "start": 24,
+      "end": 47
+    },
+    {
+      "id": "wooden-signal",
+      "number": 3,
+      "label": "木头的信号",
+      "start": 47,
+      "end": 77
+    },
+    {
+      "id": "twenty-nine-years",
+      "number": 4,
+      "label": "二十九年",
+      "start": 77,
+      "end": 103
+    },
+    {
+      "id": "twenty-eight-seconds",
+      "number": 5,
+      "label": "二十八秒",
+      "start": 103,
+      "end": 128
+    },
+    {
+      "id": "light-still-on",
+      "number": 6,
+      "label": "灯还亮着",
+      "start": 128,
+      "end": 178
+    },
+    {
+      "id": "after",
+      "number": 7,
+      "label": "尾声",
+      "start": 178,
+      "end": 204
+    }
+  ],
+  "lines": [
+    {
+      "id": "L01",
+      "number": 1,
+      "start": 7,
+      "end": 12,
+      "speaker": "lan",
+      "text": "系统自检完成。主灯将在两点十七分永久熄灭。"
+    },
+    {
+      "id": "L02",
+      "number": 2,
+      "start": 12.6,
+      "end": 17.6,
+      "speaker": "shen",
+      "text": "知道了。再替我转一圈。"
+    },
+    {
+      "id": "L03",
+      "number": 3,
+      "start": 18.2,
+      "end": 23.2,
+      "speaker": "lan",
+      "text": "今晚第三圈。能见度四百米，航道无船。"
+    },
+    {
+      "id": "L04",
+      "number": 4,
+      "start": 24,
+      "end": 29.4,
+      "speaker": "shen",
+      "text": "没船，不等于没人。"
+    },
+    {
+      "id": "L05",
+      "number": 5,
+      "start": 28.8,
+      "end": 33.5,
+      "speaker": "lan",
+      "text": "雷达没有回波。"
+    },
+    {
+      "id": "L06",
+      "number": 6,
+      "start": 34,
+      "end": 40,
+      "speaker": "shen",
+      "text": "雷达看见的是铁。人有时候是木头。"
+    },
+    {
+      "id": "L07",
+      "number": 7,
+      "start": 41,
+      "end": 46,
+      "speaker": "lan",
+      "text": "你在等一条木头船。"
+    },
+    {
+      "id": "L08",
+      "number": 8,
+      "start": 47.2,
+      "end": 53,
+      "speaker": "shen",
+      "text": "我在等一个总以为自己还赶得上的人。"
+    },
+    {
+      "id": "L09",
+      "number": 9,
+      "start": 53.5,
+      "end": 59.5,
+      "speaker": "lan",
+      "text": "白鹭号，木质渔船，未报备夜航。去年今日，它误入浅滩。"
+    },
+    {
+      "id": "L10",
+      "number": 10,
+      "start": 60.2,
+      "end": 65,
+      "speaker": "shen",
+      "text": "你记得那条船。"
+    },
+    {
+      "id": "L11",
+      "number": 11,
+      "start": 65.4,
+      "end": 70,
+      "speaker": "lan",
+      "text": "我记得每一艘被灯照到的船。"
+    },
+    {
+      "id": "L12",
+      "number": 12,
+      "start": 70.4,
+      "end": 76,
+      "speaker": "shen",
+      "text": "那你怎么不记得——灯是给还没回来的人点的。"
+    },
+    {
+      "id": "L13",
+      "number": 13,
+      "start": 77,
+      "end": 82,
+      "speaker": "lan",
+      "text": "值守记录显示，你已连续守夜二十九年。"
+    },
+    {
+      "id": "L14",
+      "number": 14,
+      "start": 82.5,
+      "end": 88,
+      "speaker": "shen",
+      "text": "所以今晚得亮着。往后，没人替他们数浪了。"
+    },
+    {
+      "id": "L15",
+      "number": 15,
+      "start": 88.5,
+      "end": 93,
+      "speaker": "lan",
+      "text": "自动化不会漏掉航道。"
+    },
+    {
+      "id": "L16",
+      "number": 16,
+      "start": 93.4,
+      "end": 98.8,
+      "speaker": "shen",
+      "text": "航道不会漏。人会迟到。"
+    },
+    {
+      "id": "L17",
+      "number": 17,
+      "start": 98.4,
+      "end": 103,
+      "speaker": "lan",
+      "text": "延迟不在我的规程里。"
+    },
+    {
+      "id": "L18",
+      "number": 18,
+      "start": 103.5,
+      "end": 109,
+      "speaker": "shen",
+      "text": "那就现在学。只晚二十八秒。"
+    },
+    {
+      "id": "L19",
+      "number": 19,
+      "start": 109.5,
+      "end": 114,
+      "speaker": "lan",
+      "text": "为什么是二十八秒。"
+    },
+    {
+      "id": "L20",
+      "number": 20,
+      "start": 114.5,
+      "end": 121,
+      "speaker": "shen",
+      "text": "那是年轻时，我错过一班船，又把它等回来的时间。"
+    },
+    {
+      "id": "L21",
+      "number": 21,
+      "start": 121.5,
+      "end": 126.5,
+      "speaker": "lan",
+      "text": "没有先例。但我可以试。"
+    },
+    {
+      "id": "L22",
+      "number": 22,
+      "start": 128,
+      "end": 131.5,
+      "speaker": "shen",
+      "text": "你看。"
+    },
+    {
+      "id": "L23",
+      "number": 23,
+      "start": 132,
+      "end": 137.5,
+      "speaker": "lan",
+      "text": "一点钟方向，微弱回波。不是铁。"
+    },
+    {
+      "id": "L24",
+      "number": 24,
+      "start": 138,
+      "end": 143.5,
+      "speaker": "shen",
+      "text": "是木头。是白鹭。"
+    },
+    {
+      "id": "L25",
+      "number": 25,
+      "start": 144,
+      "end": 150,
+      "speaker": "lan",
+      "text": "主灯延长二十八秒。这是我能给的全部。"
+    },
+    {
+      "id": "L26",
+      "number": 26,
+      "start": 150.5,
+      "end": 156.5,
+      "speaker": "shen",
+      "text": "够了。把光留给他，也留给还没靠岸的人。"
+    },
+    {
+      "id": "L27",
+      "number": 27,
+      "start": 178,
+      "end": 184.5,
+      "speaker": "lan",
+      "text": "两点十七分二十八秒。任务完成。现在，关灯。"
+    },
+    {
+      "id": "L28",
+      "number": 28,
+      "start": 185,
+      "end": 191,
+      "speaker": "lan",
+      "text": "沈师傅，明晚还来吗？"
+    },
+    {
+      "id": "L29",
+      "number": 29,
+      "start": 191.5,
+      "end": 198,
+      "speaker": "shen",
+      "text": "不来了。灯关了，海还在。"
+    }
+  ],
+  "accessibility": {
+    "captions": "全部台词同时作为画面主文本和可读台词本提供；无音频依赖",
+    "reduced_motion": "停止颗粒抖动、闪烁与大幅旋转，保留文字与时间信息",
+    "keyboard": "Space 播放/暂停，←/→ 前后 2 秒，C 打开台词本，V 切换视角，M 静音",
+    "audio_note": "仅含原创合成环境声与信号音，不含配音或第三方音频"
+  }
+}

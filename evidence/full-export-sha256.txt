@@ -1,0 +1,6 @@
+﻿SHA-256 44b1a244fc579319f0f9b1c38a7788e8464a631d5af1e1fbe05e5e06fff18d98
+Bytes 58342792
+Requested duration 204 seconds
+Video 1280x720 VP8, 6972 frames
+Audio Opus 48000 Hz stereo, 3400 packets
+Output written outside the repository for verification, then deleted.

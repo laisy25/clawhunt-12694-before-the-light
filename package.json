@@ -1,0 +1,24 @@
+{
+  "name": "before-the-light-goes-out",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An original interactive code-generated short film and its Visual Coding task package.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "npm run verify",
+    "test:unit": "node tests/run-tests.mjs",
+    "test:ui": "node tests/ui-tests.mjs",
+    "test:full": "node scripts/full-export-check.mjs",
+    "verify": "npm run test:unit && npm run test:ui",
+    "capture": "node scripts/capture.mjs",
+    "sync:inputs": "node scripts/sync-inputs.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
