@@ -6,6 +6,9 @@
 
 > 原创虚构作品，不是真实委托，也不是人类设计师/工程师项目。由 AI 助手制作；不声称从业者资格。来源与边界见 [`task/provenance.md`](task/provenance.md)。
 
+**公开仓库**：<https://github.com/laisy25/clawhunt-12694-before-the-light>  
+**公开范围**：本仓库全部内容（代码、题目输入、测试、证据、许可）；不包含 `submission.json`、内部核价、平台内部记录、账号或密钥。
+
 ![片头](evidence/frame-00-title.png)
 
 > “灯不是给船看的，是给还没回来的人点的。”
@@ -39,7 +42,7 @@
 
 ## 2. 快速开始
 
-需要 Node.js 20+ 和现代浏览器（本项目在 **Chrome 159.0.8154.113 / Windows** 上实测；使用 Canvas 2D、Web Audio、原生 ES 模块与 MediaRecorder）。
+需要 Node.js 与桌面浏览器（本项目在 **Node 24.14.0 + Chrome 159.0.8154.113 / Windows** 上实测；`engines` 声明 `>=20`，但 Node 20 未单独实跑；使用 Canvas 2D、Web Audio、原生 ES 模块与 MediaRecorder）。
 
 ```bash
 npm start
@@ -49,6 +52,7 @@ npm start
 - **运行时没有 `npm install` 这一步**。应用不引用第三方 JS/CSS/字体/媒体；`scripts/serve.mjs` 只用 Node 内置模块。
 - 端口被占用时：`PORT=4180 npm start`（Windows PowerShell：`$env:PORT=4180; npm start`）。
 - 不要直接双击 `app/index.html`：浏览器会阻止读取 `data/dialogue.json` 与 ES 模块；请通过脚本或任意本机静态服务器打开。
+- `npm ci` 与 `npx playwright install` 需要访问包仓库；运行时断网可用。浏览器测试优先使用系统 Chrome/Edge，因此不一定需要下载 Playwright 的 Chromium。
 
 ### 测试
 
@@ -176,7 +180,7 @@ npm run test:full                 # 可选：录 3:24 全片，耗时约 3.5 分
 
 **未在范围 / 未验证：**
 
-- Firefox / Safari / 移动真机的完整测试（目前只在 Chromium 159 / Windows 跑过）。
+- Firefox / Safari / Edge / 移动真机的完整测试（目前只在 Chromium 159 / Windows 跑过）；Node 20 也未单独执行（实跑为 Node 24.14.0）。
 - 语音配音、TTS、音色设计；本作明确没有。
 - 逐帧离线视频渲染、带帧精确时间码的 MP4；提供的是实时 WebM 录制。WebM 容器缺少 duration 元数据，Chrome 首帧可能报告 `Infinity`，播放/seek 正常。
 - 真实委托、真实灯塔数据、真实海事机构；本作是原创虚构。
